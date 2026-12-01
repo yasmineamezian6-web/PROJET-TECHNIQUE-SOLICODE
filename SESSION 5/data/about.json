@@ -1,0 +1,31 @@
+
+{
+    "section_number": "01 / ABOUT ME",
+    "title": "Je ne fais pas seulement",
+    "subtitle": "du code.",
+    "large_text": "Je suis développeuse passionnée par la création de produits digitaux.",
+    "paragraphs": [
+        "Mon profil se situe à la rencontre entre développement web et design digital.",
+        "J'aime comprendre un problème, imaginer une solution et la transformer en une expérience numérique fonctionnelle, esthétique et accessible."
+    ],
+    "cards": [
+        {
+            "icon": "fa-solid fa-code",
+            "color": "purple",
+            "title": "Web Development",
+            "description": "Applications web modernes, interfaces responsives et APIs."
+        },
+        {
+            "icon": "fa-solid fa-pen-nib",
+            "color": "pink",
+            "title": "Digital Design",
+            "description": "Identités visuelles, affiches, UI et créations graphiques."
+        },
+        {
+            "icon": "fa-solid fa-lightbulb",
+            "color": "orange",
+            "title": "Creative Thinking",
+            "description": "Transformer une idée en concept digital concret."
+        }
+    ]
+}

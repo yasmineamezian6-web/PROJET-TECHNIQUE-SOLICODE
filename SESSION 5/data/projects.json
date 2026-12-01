@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "title": "AquaClub",
+        "category": "WEB PLATFORM",
+        "description": "Plateforme web dédiée aux clubs de sports aquatiques avec gestion des séances, abonnements et membres.",
+        "image": "Image/AQUACLUBE.jpeg",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "PHP",
+            "MySQL"
+        ],
+        "link": "#"
+    },
+    {
+        "id": 2,
+        "title": "Portfolio Personnel",
+        "category": "WEB DESIGN",
+        "description": "Création d'un portfolio personnel moderne pour présenter mes compétences et mes réalisations.",
+        "image": "Image/PROFIL.png",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "PHP"
+        ],
+        "link": "#"
+    }
+]
